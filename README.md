@@ -7,7 +7,7 @@
 * **สมาชิกในทีม:**
   * คนที่ 1: `ธารา งาสง่า` (`6810301030`, `tharangasanga@gmail.com`)
   * คนที่ 2: `สุวิจักขณ์ ไพศาลภาณุมาศ` (`6850301003`, `suvijak.phaisan@gmail.com`)
-* **Project Board:** [ลิงก์ไปยัง GitHub Project Board ของทีม](https://github.com/tharangasanga/music-club-equipment-6810301030-6850301003)
+* **Project Board:** [ลิงก์ไปยัง GitHub Project Board ของทีม](https://github.com/tharangasanga/music-club-equipment-6810301030-6850301003.git)
 
 ## เอกสารและหลักฐานของ Iteration 0
 * หลักฐานจากลูกค้า: [`docs/customer-evidence.md`](docs/customer-evidence.md)
