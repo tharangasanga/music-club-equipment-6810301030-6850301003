@@ -17,4 +17,4 @@
 
 ## วิธีรันการทดสอบ (Build & Test)
 ```bash
-mvn -B test
+mvn -B test / mvn -B clean test "-Dcucumber.plugin=pretty" (เปิดดูไฟล์รายงานที่ Maven สร้างไว้ในโฟลเดอร์ target/surefire-reports/ หลังรันเทสต์เสร็จ)
